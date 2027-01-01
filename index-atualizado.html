@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08030e">
+<meta name="robots" content="index,follow">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Entre no universo JeffersonYTx: games, vídeos recentes, comunidade e redes oficiais.">
+<meta property="og:type" content="website"><meta property="og:title" content="JeffersonYTx | Games, comunidade e diversão"><meta property="og:description" content="Acompanhe vídeos, novidades e redes oficiais do JeffersonYTx."><meta property="og:image" content="assets/banner-jeffersonytx.jpg">
+<title>JeffersonYTx | Games • Entretenimento • Diversão</title>
+<style>
+:root{--black:#050308;--panel:#09060e;--purple:#a000ff;--purple2:#c000ff;--pink:#ed35ff;--white:#fff;--muted:#d8cde0;--line:#8c19c5}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:#08040d;color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.42}a{color:inherit;text-decoration:none}button{font:inherit}
+.site-header{height:96px;background:#050308;border-bottom:2px solid #8700c9;box-shadow:0 4px 22px #9c00ff30;position:relative;z-index:20}
+.header-inner{height:100%;display:flex;align-items:center;padding:0 4.1%;gap:clamp(18px,3vw,52px)}
+.brand{display:flex;align-items:center;flex:0 0 390px;max-width:29vw}.brand img{display:block;width:100%;height:auto;max-height:82px;object-fit:contain}
+.nav-main{display:flex;align-items:center;gap:clamp(15px,2.1vw,38px);white-space:nowrap}.nav-main a{height:54px;min-width:105px;display:flex;align-items:center;justify-content:center;gap:9px;flex-direction:column;font-weight:700;font-size:16px;transition:.2s}.nav-main a.active{height:52px;min-width:122px;border-radius:13px;background:linear-gradient(120deg,#7900d8,#b000ff);box-shadow:0 0 18px #a100ff75;flex-direction:row}.nav-main a:not(.active):hover{color:#e8a5ff;transform:translateY(-2px)}.nav-main svg{width:23px;height:23px;fill:currentColor}
+.nav-socials{margin-left:auto;border-left:2px solid #eee;border-right:2px solid #eee;padding:0 34px;display:flex;align-items:center;gap:clamp(18px,2vw,34px);height:48px}.nav-socials a{display:grid;place-items:center;width:35px;height:38px;transition:.22s}.nav-socials a:hover{transform:translateY(-5px);filter:drop-shadow(0 0 8px #c000ff)}.nav-socials svg{width:32px;height:32px;fill:currentColor}.yt{color:#ff1717}.tt{color:#fff;filter:drop-shadow(2px 1px #00e5ff) drop-shadow(-2px -1px #ff287a)}.ig{color:#ff4c9a}.tw{color:#a64bff}.dc{color:#8991ff}.search-btn{border:0;background:transparent;color:#fff;width:46px;height:50px;display:grid;place-items:center;cursor:pointer}.search-btn svg{width:30px;height:30px;stroke:currentColor;fill:none;stroke-width:2.5}
+.hero{width:100%;height:auto;aspect-ratio:1672/421;background:#10051a url('assets/banner-jeffersonytx.jpg') center center/100% 100% no-repeat;border-bottom:2px solid #9e00e9;box-shadow:0 9px 25px #9000ff48}
+.content-area{padding:22px 1.45% 26px;background:linear-gradient(180deg,#0b0611,#08040c)}
+.columns{display:grid;grid-template-columns:minmax(270px,18.7fr) minmax(520px,57.8fr) minmax(270px,18.7fr);gap:18px;align-items:stretch;max-width:1800px;margin:0 auto}
+.panel{background:linear-gradient(145deg,#0d0913,#050309);border:2px solid #6e19a0;border-radius:18px;box-shadow:0 0 16px #9b00ff28,inset 0 0 14px #5d00851c}
+.about{padding:20px 24px;display:flex;flex-direction:column;justify-content:center}.panel-heading{display:flex;align-items:center;gap:13px;font-size:23px;font-weight:800;margin:0 0 15px}.heading-icon{font-size:39px;color:#c000ff;line-height:1}.about p{font-size:18px;line-height:1.48;margin:0 0 24px}.action{display:inline-flex;justify-content:center;align-items:center;gap:12px;background:linear-gradient(110deg,#8300df,#c000ff);border-radius:13px;padding:12px 22px;font-size:17px;font-weight:800;box-shadow:0 5px 16px #a000ff44;transition:.2s}.action:hover{transform:translateY(-3px);filter:brightness(1.15);box-shadow:0 9px 22px #a000ff70}.about .action{align-self:center;min-width:205px}
+.featured{padding:16px 18px 18px;min-width:0}.featured-top{display:flex;align-items:center;justify-content:space-between;margin:0 0 15px}.featured-title{font-size:23px;font-weight:800;display:flex;align-items:center;gap:13px;margin:0}.play-mark{font-size:35px;color:#bd00ff;text-shadow:0 0 12px #ae00ff}.all-videos{font-size:18px;font-weight:800;color:#d83bff}.all-videos:hover{text-shadow:0 0 12px #d000ff}
+.videos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;min-height:185px}.video{display:block;min-width:0;overflow:hidden;background:#08050d;border:2px solid #7e1aa8;border-radius:14px;transition:.22s}.video:hover{transform:translateY(-4px);box-shadow:0 0 18px #b000ff70}.video img{width:100%;aspect-ratio:1.5;object-fit:cover;display:block;background:#190b23}.video-info{padding:9px 11px 11px}.video-info strong{display:block;font-size:14px;line-height:1.3}.video-info small{display:block;color:#cdbbd8;font-size:12px;margin-top:4px}.video-state{grid-column:1/-1;display:grid;place-items:center;min-height:150px;padding:20px;text-align:center;color:#d9c9e5;border:1px dashed #71319a;border-radius:12px;background:#0b0711}.video-state.error{color:#ffd3e3}
+.right-stack{display:grid;grid-template-rows:1fr 1fr;gap:10px}.right-card{padding:13px 17px;display:flex;flex-direction:column;justify-content:center}.right-card h3{display:flex;align-items:center;gap:12px;font-size:21px;margin:0 0 8px}.right-icon{font-size:36px;color:#c000ff;line-height:1}.right-card p{font-size:14px;margin:0 0 11px 40px}.right-card .action{font-size:15px;padding:9px 12px;margin-left:0;width:100%}
+.site-footer{min-height:100px;background:#050308;border-top:3px solid #9500df;box-shadow:0 -7px 25px #a000ff30;padding:15px 2%;display:flex;align-items:center;justify-content:space-between;gap:22px}.foot-brand{display:flex;align-items:center;gap:13px;font-weight:800;font-size:17px;white-space:nowrap}.foot-crown{font-size:37px;color:#b800ff}.foot-sep{height:39px;width:2px;background:#eee}.foot-url{display:flex;align-items:center;gap:13px;font-size:17px;font-weight:700;white-space:nowrap}.globe{font-size:32px}.foot-motto{display:flex;align-items:center;gap:24px;color:#d52aff;font-size:clamp(21px,2.5vw,36px);font-style:italic;font-weight:900;white-space:nowrap}.foot-motto:before,.foot-motto:after{content:"";height:3px;width:65px;background:#a500ee}.foot-icons{display:flex;align-items:center;gap:17px}.foot-icons a{display:grid;place-items:center;width:30px;height:35px;transition:.2s}.foot-icons a:hover{transform:translateY(-4px);filter:drop-shadow(0 0 7px #c000ff)}.foot-icons svg{width:27px;height:27px;fill:currentColor}.copyright{text-align:center;background:#050308;color:#897b91;padding:0 0 12px;font-size:11px}
+.search-modal{display:none;position:fixed;inset:0;background:#000c;z-index:80;place-items:center;padding:20px}.search-modal.open{display:grid}.search-card{width:min(520px,100%);padding:24px;background:#10091a;border:1px solid #b000ff;border-radius:15px;box-shadow:0 0 35px #a000ff66}.search-card input{width:100%;padding:13px;border-radius:8px;border:1px solid #8032a5;background:#050308;color:white}.close{float:right;background:none;border:0;color:white;font-size:25px;cursor:pointer}
+@media(max-width:1250px){.header-inner{padding:0 2%;gap:18px}.brand{flex-basis:280px}.nav-main{gap:8px}.nav-main a{min-width:78px}.nav-socials{padding:0 18px;gap:16px}.columns{grid-template-columns:260px minmax(440px,1fr) 260px;gap:12px}.about{padding:17px}.panel-heading,.featured-title{font-size:20px}.foot-motto:before,.foot-motto:after{width:35px}}
+@media(max-width:980px){.site-header{height:auto;min-height:82px}.header-inner{min-height:82px;flex-wrap:wrap;padding:8px 3%;gap:12px}.brand{flex:1 1 230px;max-width:300px}.brand img{max-height:65px}.nav-main{order:3;width:100%;justify-content:center;padding-bottom:7px}.nav-socials{margin-left:auto;border:0;padding:0 8px;gap:12px}.nav-socials a{width:27px}.nav-socials svg{width:25px}.columns{grid-template-columns:1fr 1.7fr}.right-stack{grid-column:1/-1;grid-template-columns:1fr 1fr;grid-template-rows:auto}.site-footer{flex-wrap:wrap;justify-content:center}.foot-motto{order:3;width:100%;justify-content:center}}
+@media(max-width:650px){.header-inner{gap:6px}.brand{max-width:210px}.nav-socials{gap:7px}.nav-socials a{width:23px}.nav-socials svg{width:22px}.search-btn{width:30px}.nav-main{gap:3px}.nav-main a{min-width:0;flex:1;font-size:12px;height:43px}.nav-main a.active{min-width:0;height:43px}.nav-main svg{width:17px;height:17px}.hero{aspect-ratio:1672/520;background-size:auto 100%;background-position:center}.content-area{padding:14px 12px}.columns{display:flex;flex-direction:column;gap:12px}.about{order:1}.featured{order:2}.right-stack{order:3;display:grid;grid-template-columns:1fr}.videos{grid-template-columns:1fr}.video{display:grid;grid-template-columns:42% 1fr;align-items:center}.video img{height:100%;aspect-ratio:1.35}.site-footer{gap:13px;padding:18px 10px}.foot-brand,.foot-url{font-size:13px}.foot-motto{font-size:20px;gap:9px}.foot-motto:before,.foot-motto:after{width:20px}.foot-icons{gap:8px}.foot-icons svg{width:22px}.foot-sep{height:28px}.foot-crown{font-size:28px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Dock de redes sociais inspirado no macOS */
+.nav-socials{
+  position:relative; isolation:isolate; height:62px; padding:7px 22px; gap:17px;
+  border:1px solid rgba(255,255,255,.22); border-radius:20px;
+  background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(30,12,48,.58));
+  box-shadow:0 9px 28px rgba(0,0,0,.42),inset 0 1px rgba(255,255,255,.16),0 0 18px rgba(170,0,255,.16);
+  backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
+}
+.nav-socials a{
+  position:relative; flex:0 0 38px; width:38px; height:42px; border-radius:12px;
+  transform-origin:50% 100%; transition:transform .28s cubic-bezier(.2,.8,.2,1),filter .28s,background .28s;
+}
+.nav-socials a:hover,.nav-socials a:focus-visible{
+  z-index:3; transform:translateY(-12px) scale(1.48); background:rgba(255,255,255,.12);
+  filter:drop-shadow(0 0 8px currentColor) drop-shadow(0 8px 8px rgba(0,0,0,.45)); outline:none;
+}
+/* Magnificação dos ícones vizinhos, como no Dock do Mac */
+.nav-socials:has(a:nth-child(1):hover) a:nth-child(2),
+.nav-socials:has(a:nth-child(2):hover) a:nth-child(1),.nav-socials:has(a:nth-child(2):hover) a:nth-child(3),
+.nav-socials:has(a:nth-child(3):hover) a:nth-child(2),.nav-socials:has(a:nth-child(3):hover) a:nth-child(4),
+.nav-socials:has(a:nth-child(4):hover) a:nth-child(3),.nav-socials:has(a:nth-child(4):hover) a:nth-child(5),
+.nav-socials:has(a:nth-child(5):hover) a:nth-child(4){transform:translateY(-6px) scale(1.2)}
+.nav-socials a::after{
+  content:attr(aria-label); position:absolute; left:50%; bottom:calc(100% + 12px); transform:translate(-50%,5px);
+  padding:5px 9px; border:1px solid rgba(255,255,255,.18); border-radius:7px;
+  background:rgba(12,7,19,.92); color:#fff; font-size:11px; font-weight:700; white-space:nowrap;
+  opacity:0; pointer-events:none; transition:opacity .18s,transform .18s; box-shadow:0 4px 14px #0008;
+}
+.nav-socials a:hover::after,.nav-socials a:focus-visible::after{opacity:1;transform:translate(-50%,0)}
+.nav-socials svg{width:31px;height:31px}
+.foot-icons a{transition:transform .25s cubic-bezier(.2,.8,.2,1),filter .25s}
+.foot-icons a:hover,.foot-icons a:focus-visible{transform:translateY(-7px) scale(1.25);filter:drop-shadow(0 0 9px currentColor);outline:none}
+@media(max-width:980px){.nav-socials{height:52px;padding:5px 13px;gap:11px}.nav-socials a{flex-basis:31px;width:31px;height:35px}.nav-socials svg{width:26px;height:26px}}
+@media(max-width:650px){.nav-socials{height:45px;padding:4px 8px;gap:6px;border-radius:14px}.nav-socials a{flex-basis:25px;width:25px;height:30px}.nav-socials svg{width:22px;height:22px}.nav-socials a:hover,.nav-socials a:focus-visible{transform:translateY(-7px) scale(1.25)}.nav-socials a::after{font-size:9px;bottom:calc(100% + 8px)}}
+@media(prefers-reduced-motion:reduce){.nav-socials a,.foot-icons a{transition:none}}
+
+/* Dock gamer inspirado no macOS: botões identificáveis, brilho discreto e magnificação */
+.social-dock-wrap{display:flex;justify-content:center;padding:18px 16px 20px;background:linear-gradient(180deg,#0b0611 0%,#100719 100%);border-bottom:1px solid #7411a8;box-shadow:0 8px 22px #9500ff18}
+.social-dock{display:flex;align-items:center;justify-content:center;gap:12px;max-width:100%;padding:7px 10px;border:1px solid rgba(184,75,255,.28);border-radius:20px;background:linear-gradient(135deg,rgba(22,12,34,.92),rgba(8,5,14,.92));box-shadow:0 8px 28px #0008,inset 0 1px rgba(255,255,255,.06);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.dock-link{position:relative;display:flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 15px;border:1px solid #48205f;border-radius:13px;background:linear-gradient(145deg,#160d20,#0a0710);color:#f8f4ff;font-size:14px;font-weight:750;white-space:nowrap;box-shadow:inset 0 1px rgba(255,255,255,.04);transform:translateY(0) scale(1);transform-origin:center bottom;transition:transform .24s cubic-bezier(.2,.8,.2,1),border-color .24s,box-shadow .24s,background .24s}
+.dock-link svg{width:19px;height:19px;flex:0 0 19px;fill:currentColor}.dock-link img{width:25px;height:25px;flex:0 0 25px;object-fit:contain;border-radius:5px}.dock-link.dock-ml img{width:34px;height:23px;flex-basis:34px;border-radius:4px}.dock-link.dock-livepix img{background:#fff;padding:2px}
+.dock-link.dock-instagram img{width:25px;height:25px;flex-basis:25px;border-radius:6px;object-fit:cover}
+.footer-links .ig img,.footer-social .ig img{width:19px;height:19px;object-fit:contain;border-radius:4px}
+.dock-link:hover,.dock-link:focus-visible{z-index:3;transform:translateY(-7px) scale(1.07);border-color:#d04aff;background:linear-gradient(145deg,#281039,#13091e);box-shadow:0 0 0 1px #b52aff55,0 8px 22px #a000ff35,0 0 17px #a000ff35;outline:none}
+.dock-link:active{transform:translateY(-3px) scale(1.02)}
+.dock-youtube svg{color:#ff303b}.dock-tiktok svg{color:#fff;filter:drop-shadow(1px 1px #00d9ef) drop-shadow(-1px -1px #ff2e83)}.dock-instagram svg{color:#ff5b9f}.dock-discord svg{color:#929bff}.dock-telegram svg{color:#39aef0}.dock-livepix svg{color:#24c5d7}.dock-ml svg{color:#ffe05b}
+@media(max-width:1100px){.social-dock{justify-content:flex-start;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#7b1caf #100719;padding:9px 12px;max-width:100%;width:max-content}.social-dock-wrap{overflow:hidden}.dock-link{padding:0 13px}}
+@media(max-width:650px){.social-dock-wrap{padding:12px 8px 15px}.social-dock{gap:8px;border-radius:15px}.dock-link{min-height:42px;padding:0 12px;font-size:12px;border-radius:11px;gap:7px}.dock-link svg{width:17px;height:17px;flex-basis:17px}.dock-link img{width:22px;height:22px;flex-basis:22px}.dock-link.dock-ml img{width:30px;height:21px;flex-basis:30px}.dock-link:hover,.dock-link:focus-visible{transform:translateY(-4px) scale(1.03)}}
+@media(prefers-reduced-motion:reduce){.dock-link{transition:none}}
+
+
+
+/* Ajustes finais de responsividade e dimensionamento de logos */
+html,body{width:100%;max-width:100%;min-width:0;overflow-x:hidden}
+body{min-height:100vh}
+img,svg{max-width:100%}
+.site-header,.header-inner,.content-area,.columns,.site-footer{min-width:0;max-width:100%}
+.brand{min-width:0;flex:0 1 clamp(170px,24vw,330px);max-width:34vw}
+.brand img{width:100%;height:auto;max-width:100%;object-fit:contain}
+.hero{display:block;width:100%;max-width:100%;aspect-ratio:1672/421;background-size:100% 100%;background-position:center}
+.columns{width:100%;grid-template-columns:minmax(0,0.95fr) minmax(0,2.8fr) minmax(0,0.95fr)}
+.panel,.featured,.about,.right-stack{min-width:0;max-width:100%}
+.videos{width:100%;grid-template-columns:repeat(3,minmax(0,1fr))}
+.video{min-width:0;max-width:100%}
+.video img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.video-info strong{overflow-wrap:anywhere}
+.foot-icons a img{display:block;width:27px;height:27px;max-width:27px;max-height:27px;object-fit:contain;border-radius:5px}
+.social-dock-wrap{width:100%;max-width:100%;min-width:0}
+.social-dock{width:fit-content;max-width:100%;min-width:0}
+.dock-link img{display:block;max-width:34px;max-height:25px;object-fit:contain}
+
+@media (max-width:1200px){
+ .header-inner{gap:clamp(8px,1.5vw,18px)}
+ .brand{flex-basis:clamp(160px,21vw,260px);max-width:25vw}
+ .nav-main{gap:clamp(2px,0.8vw,10px)}
+ .nav-main a{min-width:clamp(62px,7vw,90px);font-size:14px}
+ .nav-main a.active{min-width:clamp(72px,8vw,100px)}
+ .columns{grid-template-columns:minmax(210px,0.9fr) minmax(0,2fr)}
+ .right-stack{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}
+ .right-card{min-width:0}
+ .site-footer{flex-wrap:wrap;justify-content:center}
+}
+@media (max-width:760px){
+ .site-header{height:auto;min-height:0}
+ .header-inner{height:auto;min-height:0;padding:10px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 10px}
+ .brand{grid-column:1;grid-row:1;flex:none;width:min(100%,220px);max-width:100%;}
+ .brand img{max-height:54px;width:auto;max-width:100%;}
+ .search-btn{grid-column:2;grid-row:1;width:40px;height:42px}
+ .nav-main{grid-column:1/-1;grid-row:2;width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:2px 0 0}
+ .nav-main a,.nav-main a.active{min-width:0;width:100%;height:42px;min-height:42px;flex-direction:row;gap:5px;font-size:clamp(10px,2.8vw,13px);border-radius:10px}
+ .nav-main svg{width:16px;height:16px;flex:0 0 16px}
+ .hero{aspect-ratio:1672/421;background-size:100% 100%;background-position:center}
+ .social-dock-wrap{padding:11px 8px 13px;justify-content:flex-start}
+ .social-dock{width:100%;max-width:100%;justify-content:flex-start;overflow-x:auto;overflow-y:visible;scroll-snap-type:x proximity;scrollbar-width:thin;padding:8px 9px 11px;gap:8px}
+ .dock-link{flex:0 0 auto;scroll-snap-align:start;min-height:42px;padding:0 11px;font-size:12px}
+ .content-area{padding:12px 10px 18px}
+ .columns{display:flex;flex-direction:column;gap:11px;width:100%}
+ .about,.featured,.right-stack{width:100%;order:initial}
+ .about{padding:17px}
+ .featured{padding:14px 12px}
+ .featured-top{gap:8px;flex-wrap:wrap}
+ .featured-title{font-size:clamp(17px,4.6vw,21px);gap:8px}
+ .all-videos{font-size:14px}
+ .videos{grid-template-columns:1fr;gap:10px;min-height:0}
+ .video{display:grid;grid-template-columns:minmax(112px,38%) minmax(0,1fr);align-items:center}
+ .video img{height:100%;min-height:82px;aspect-ratio:16/9}
+ .video-info{padding:8px 9px}
+ .video-info strong{font-size:13px}
+ .video-info small{font-size:11px}
+ .right-stack{display:grid;grid-template-columns:1fr;gap:10px}
+ .right-card{padding:14px 15px}
+ .site-footer{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:15px 10px}
+ .foot-brand,.foot-url{white-space:normal;justify-content:center;font-size:12px}
+ .foot-url{overflow-wrap:anywhere;gap:7px}
+ .foot-sep{height:25px}
+ .foot-motto{order:3;width:100%;white-space:normal;text-align:center;justify-content:center;font-size:clamp(17px,5vw,22px);gap:8px}
+ .foot-motto:before,.foot-motto:after{width:clamp(12px,5vw,24px)}
+ .foot-icons{width:100%;justify-content:center;gap:13px}
+ .foot-icons a{width:30px;height:32px}
+ .foot-icons svg,.foot-icons a img{width:23px;height:23px;max-width:23px;max-height:23px}
+}
+@media (max-width:380px){
+ .header-inner{padding-left:8px;padding-right:8px}
+ .brand{width:min(100%,180px)}
+ .nav-main a,.nav-main a.active{font-size:10px;gap:3px}
+ .nav-main svg{width:14px;height:14px;flex-basis:14px}
+ .dock-link{font-size:11px;padding:0 9px}
+ .video{grid-template-columns: minmax(100px,36%) minmax(0,1fr)}
+ .foot-brand,.foot-url{font-size:11px}
+}
+@media (min-width:1500px){
+ .header-inner{max-width:1900px;margin:0 auto}
+ .columns{max-width:1800px}
+ .content-area{padding-left:2.5%;padding-right:2.5%}
+}
+@media(prefers-reduced-motion:reduce){.dock-link,.video,.action{transition:none!important}}
+
+
+
+/* Barra de estatísticas adicionada sem alterar os componentes existentes */
+.channel-stats-wrap{width:100%;padding:14px 16px 18px;background:linear-gradient(180deg,#0b0611 0%,#08040d 100%)}
+.channel-stats{width:min(1180px,100%);margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:13px;border:1px solid #a52bd0;border-radius:16px;background:linear-gradient(115deg,#18072a 0%,#26083b 48%,#12071e 100%);box-shadow:0 0 18px #a000ff28,inset 0 0 16px #a000ff12}
+.stat-item{min-width:0;display:flex;align-items:center;justify-content:center;gap:10px;padding:7px 8px;text-align:left}
+.stat-icon{font-size:clamp(22px,2.4vw,30px);line-height:1;filter:drop-shadow(0 0 7px #c000ff70)}
+.stat-copy{min-width:0;display:flex;flex-direction:column;gap:2px}
+.stat-value{font-size:clamp(19px,2.1vw,27px);font-weight:900;line-height:1.1;white-space:nowrap;color:#fff;text-shadow:0 0 10px #b000ff50;font-variant-numeric:tabular-nums}
+.stat-label{font-size:clamp(10px,1.05vw,13px);font-weight:700;color:#d9c7e8;line-height:1.25}
+@media(max-width:760px){.channel-stats-wrap{padding:10px 10px 14px}.channel-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:10px}.stat-item{justify-content:flex-start;padding:8px 6px}.stat-value{font-size:clamp(18px,5vw,24px)}.stat-label{font-size:11px}}
+@media(max-width:360px){.channel-stats{gap:4px;padding:7px}.stat-item{gap:6px}.stat-icon{font-size:20px}.stat-value{font-size:17px}.stat-label{font-size:10px}}
+
+
+/* Refinamento profissional V7 — identidade gamer roxa preservada */
+:root{--stroke:rgba(190,120,255,.24)}
+body{background:radial-gradient(ellipse at 50% -18%,rgba(139,45,205,.20),transparent 48%),#07050b;letter-spacing:.005em}
+.site-header{position:sticky;top:0;height:82px;background:rgba(7,5,11,.90);backdrop-filter:blur(18px);border-bottom:1px solid rgba(192,132,252,.25);box-shadow:0 8px 30px rgba(0,0,0,.24)}
+.header-inner{max-width:1600px;margin:0 auto;padding:0 clamp(18px,4vw,58px);gap:clamp(18px,3vw,44px)}.brand{flex-basis:270px;max-width:25vw}.brand img{max-height:66px}
+.nav-main{gap:clamp(7px,1.4vw,22px)}.nav-main a,.nav-main a.active{min-width:88px;height:46px;font-size:13px;border-radius:11px}.nav-main a.active{min-width:102px;background:linear-gradient(125deg,#7e22ce,#c026d3);box-shadow:0 7px 22px rgba(168,85,247,.28)}
+.search-btn{width:42px;height:42px;border:1px solid var(--stroke);border-radius:12px;background:#160d20}.search-btn:hover{background:#251333;color:#e9a8ff}
+.hero{max-height:390px;min-height:150px;background-size:cover;background-position:center 48%;border-bottom:1px solid rgba(192,132,252,.35);box-shadow:0 18px 45px rgba(0,0,0,.28)}
+.social-dock-wrap{padding:17px clamp(12px,3vw,42px) 5px;background:transparent}.social-dock{max-width:1320px;margin:0 auto;padding:9px 12px;display:flex;align-items:stretch;justify-content:center;gap:8px;border:1px solid var(--stroke);border-radius:17px;background:rgba(17,11,26,.88);box-shadow:0 18px 55px rgba(0,0,0,.32)}
+.dock-link{min-height:54px;padding:0 14px;border:1px solid transparent;border-radius:11px;color:#e9e1f1;font-size:12px;font-weight:700;gap:8px}.dock-link svg,.dock-link img{width:20px;height:20px;max-width:20px;max-height:20px}.dock-link:hover{transform:translateY(-3px);background:#241331;border-color:rgba(192,132,252,.24);filter:none}
+.channel-stats-wrap{padding:13px clamp(12px,3vw,42px) 24px;background:transparent}.channel-stats{max-width:1320px;padding:17px 20px;gap:10px;border:1px solid var(--stroke);border-radius:17px;background:linear-gradient(115deg,rgba(26,13,39,.96),rgba(17,11,27,.96));box-shadow:0 18px 55px rgba(0,0,0,.32)}
+.stat-item{justify-content:flex-start;padding:9px 16px;border-right:1px solid rgba(216,180,254,.12)}.stat-item:last-child{border-right:0}.stat-icon{font-size:25px}.stat-value{font-size:clamp(21px,2vw,28px);text-shadow:none}.stat-label{font-size:11px;color:#bfb2ce}.stats-note{max-width:1320px;margin:7px auto 0;text-align:right;color:#82758d;font-size:10px}
+.content-area{padding:20px clamp(14px,3vw,42px) 40px;background:transparent}.columns{max-width:1320px;grid-template-columns:minmax(220px,.82fr) minmax(420px,1.9fr) minmax(220px,.82fr);gap:16px}
+.panel{border:1px solid var(--stroke);border-radius:17px;background:linear-gradient(145deg,rgba(20,14,29,.98),rgba(11,8,16,.98));box-shadow:0 12px 38px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.025)}.about{padding:25px 23px}.panel-heading,.featured-title{font-size:19px;letter-spacing:-.02em}.heading-icon,.right-icon,.play-mark{color:#d18aff;text-shadow:0 0 18px rgba(192,132,252,.25)}.about p{font-size:15px;color:#c9bfd5;line-height:1.7}
+.action{background:linear-gradient(120deg,#7e22ce,#a21caf);border:1px solid rgba(233,183,255,.18);border-radius:10px;padding:11px 17px;font-size:13px;box-shadow:0 7px 18px rgba(126,34,206,.22)}.featured{padding:19px}.featured-top{gap:12px;align-items:center}.video-actions{display:flex;align-items:center;gap:14px}.all-videos{font-size:12px;color:#e5a5ff;white-space:nowrap}
+.refresh-videos{border:1px solid var(--stroke);border-radius:9px;background:#1b1026;color:#e9d9f5;padding:8px 11px;font-size:11px;font-weight:800;cursor:pointer}.refresh-videos:hover{background:#2a163b}.refresh-videos:disabled{opacity:.55;cursor:wait}
+.videos{gap:11px;min-height:190px}.video{border:1px solid rgba(190,120,255,.24);border-radius:12px;background:#0b0810}.video:hover{transform:translateY(-4px);border-color:#bd7aff;box-shadow:0 13px 28px rgba(126,34,206,.2)}.video img{aspect-ratio:16/9}.video-info{padding:11px 12px 13px}.video-info strong{font-size:12px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:35px}.video-info small{font-size:10px;color:#9e91aa}.video-state{border:1px dashed rgba(190,120,255,.32);background:#100b18;border-radius:12px;font-size:13px}
+.right-stack{gap:12px}.right-card{padding:17px}.right-card h3{font-size:15px}.right-card p{font-size:12px;color:#bdb1c9}.right-card .action{font-size:12px}.site-footer{min-height:94px;background:#08060c;border-top:1px solid rgba(190,120,255,.24);box-shadow:none;padding:20px clamp(14px,4vw,58px)}.foot-brand{font-size:14px}.foot-crown{font-size:27px}.foot-url{font-size:12px;color:#c9bfd5}.foot-motto{font-size:clamp(16px,1.8vw,23px);color:#d8a2ff}.foot-motto:before,.foot-motto:after{height:1px;width:34px}.copyright{font-size:10px;color:#71677b;padding:0 0 14px}
+.search-card{border:1px solid var(--stroke);background:#120c1b;box-shadow:0 25px 80px rgba(0,0,0,.5)}.search-card input{border:1px solid var(--stroke);outline:none}.search-card input:focus{border-color:#c084fc;box-shadow:0 0 0 3px rgba(192,132,252,.12)}:focus-visible{outline:2px solid #e9a8ff;outline-offset:3px}
+@media(max-width:1100px){.columns{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}.right-stack{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr))}.about{min-height:220px}.social-dock{justify-content:flex-start;overflow-x:auto;scrollbar-width:thin}.dock-link{flex:0 0 auto}}
+@media(max-width:760px){.site-header{position:relative;height:auto}.header-inner{padding:9px 14px;gap:8px}.brand{flex:1 1 180px;max-width:220px}.brand img{max-height:53px}.nav-main{order:3;gap:5px;padding:3px 0 5px}.nav-main a,.nav-main a.active{min-width:0;flex:1;height:40px;font-size:11px;gap:4px}.nav-main svg{width:17px;height:17px}.search-btn{margin-left:auto}.hero{min-height:120px;aspect-ratio:2.55/1;background-size:cover}.social-dock-wrap{padding:12px 10px 3px}.social-dock{gap:5px;padding:7px}.dock-link{min-height:47px;padding:0 11px;font-size:11px}.channel-stats-wrap{padding:10px 10px 17px}.channel-stats{padding:9px;gap:4px}.stat-item{border:0;padding:9px 7px;gap:8px}.stat-icon{font-size:21px}.stat-value{font-size:19px}.stat-label{font-size:10px}.stats-note{text-align:center}.content-area{padding:10px 10px 24px}.columns{grid-template-columns:1fr;gap:11px}.about{min-height:0;padding:19px}.featured{padding:14px}.featured-title{font-size:17px}.video-actions{gap:8px}.refresh-videos{padding:7px 8px;font-size:10px}.all-videos{font-size:11px}.videos{grid-template-columns:1fr;gap:9px}.video{display:grid;grid-template-columns:minmax(115px,38%) minmax(0,1fr);align-items:center}.video img{height:100%;min-height:82px;aspect-ratio:16/9}.video-info{padding:9px}.video-info strong{font-size:12px;min-height:0}.right-stack{grid-column:auto;grid-template-columns:1fr;gap:10px}.right-card{padding:15px}.site-footer{gap:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* Acessibilidade e resultados da pesquisa */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.search-card h2{margin:0 36px 8px 0}.search-card p{color:#c9bfd5;font-size:13px}
+.search-status{min-height:1.3em;margin:9px 0 3px}
+.search-results{list-style:none;margin:0;padding:0;display:grid;gap:7px;max-height:42vh;overflow:auto}
+.search-results a{display:block;padding:10px 12px;border:1px solid rgba(190,120,255,.24);border-radius:8px;background:#0b0810}
+.search-results a:hover,.search-results a:focus-visible{border-color:#c084fc;background:#21112e}
+.search-modal[aria-hidden="true"]{visibility:hidden}
+.search-modal.open[aria-hidden="false"]{visibility:visible}
+
+
+/* Fundo inteligente global — fica atrás de todo o conteúdo. */
+body {
+  position: relative;
+  isolation: isolate;
+  background: #08040d;
+}
+#site-background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background: #08040d;
+}
+#site-background video,
+#site-background img {
+  position: absolute;
+  inset: 0;
+  display: none;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+.content-area {
+  background: transparent;
+}
+
+</style>
+</head>
+<body>
+
+<!-- Fundo inteligente: vídeo MP4 primeiro, depois WEBP, JPG e PNG. -->
+<div id="site-background" aria-hidden="true">
+  <video id="site-background-video" autoplay muted loop playsinline preload="auto"></video>
+  <img id="site-background-image" alt="">
+</div>
+
+<header class="site-header" id="inicio">
+ <div class="header-inner">
+  <a class="brand" href="#inicio" aria-label="JeffersonYTx - Início"><img src="assets/logo-jeffersonytx.jpg" alt="JeffersonYTx"></a>
+  <nav class="nav-main" aria-label="Menu principal">
+   <a class="active" href="#inicio"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>Início</a>
+   <a href="#conteudo"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Vídeos</a>
+   <a href="#conteudo"><svg viewBox="0 0 24 24"><path d="M4 5h16v3H4zm0 5h16v3H4zm0 5h11v3H4z"/></svg>Playlists</a>
+   <a href="#sobre"><svg viewBox="0 0 24 24"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm-8 9a8 8 0 0 1 16 0z"/></svg>Sobre</a>
+  </nav>
+  <button class="search-btn" id="searchBtn" aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16 16 5 5"/></svg></button>
+ </div>
+</header>
+
+<section class="hero" aria-label="Banner JeffersonYTx com Goku, Naruto e Luffy"></section>
+
+<section class="social-dock-wrap" aria-label="Conecte-se com JeffersonYTx">
+ <nav class="social-dock" aria-label="Redes sociais e canais oficiais">
+  <a class="dock-link dock-youtube" href="https://www.youtube.com/channel/UCiiLysN31pmMoBn_yHX1oCA" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7a3 3 0 0 0-2-2C19 4.5 12 4.5 12 4.5s-7 0-9 .5a3 3 0 0 0-2 2A31 31 0 0 0 .5 12 31 31 0 0 0 1 17a3 3 0 0 0 2 2c2 .5 9 .5 9 .5s7 0 9-.5a3 3 0 0 0 2-2 31 31 0 0 0 .5-5 31 31 0 0 0-.5-5ZM9.5 15.5v-7l6 3.5z"/></svg><span>YouTube</span>
+  </a>
+  <a class="dock-link dock-tiktok" href="https://www.tiktok.com/@jeffersonytx" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 7.2a6.7 6.7 0 0 1-4.1-1.4v9.1a6.3 6.3 0 1 1-5.4-6.2v3.2a3.1 3.1 0 1 0 2.2 3V0h3.2c.2 2.5 1.7 4.5 4.1 5.1z"/></svg><span>TikTok</span>
+  </a>
+  <a class="dock-link dock-instagram" href="https://www.instagram.com/jeffersonytx/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+   <img src="assets/logo-instagram.webp" alt="Instagram"><span>Instagram</span>
+  </a>
+  <a class="dock-link dock-discord" href="https://discord.gg/YVfKPnjwWk" target="_blank" rel="noopener noreferrer" aria-label="Discord">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.7 5.2A18 18 0 0 0 15.3 4l-.5 1a16 16 0 0 0-5.6 0l-.5-1a18 18 0 0 0-4.4 1.2C1.5 9.3.8 13.3 1.2 17.2a18 18 0 0 0 5.4 2.7l1.2-2a11 11 0 0 1-1.9-.9l.5-.4a13 13 0 0 0 11.2 0l.5.4a11 11 0 0 1-1.9.9l1.2 2a18 18 0 0 0 5.4-2.7c.5-4.5-.8-8.5-3.1-12ZM8.8 14.8c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.4 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg><span>Discord</span>
+  </a>
+  <a class="dock-link dock-telegram" href="https://t.me/grupoytx" target="_blank" rel="noopener noreferrer" aria-label="Telegram Grupo">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 3.3 18.4 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.8 13.5.9 12c-1.1-.3-1.1-1 .2-1.5L20.2 3c.9-.3 1.7.2 1.5.3Z"/></svg><span>Telegram Grupo</span>
+  </a>
+  <a class="dock-link dock-telegram" href="https://t.me/ComunidadeYTx" target="_blank" rel="noopener noreferrer" aria-label="Telegram Canal">
+   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 3.3 18.4 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.8 13.5.9 12c-1.1-.3-1.1-1 .2-1.5L20.2 3c.9-.3 1.7.2 1.5.3Z"/></svg><span>Telegram Canal</span>
+  </a>
+  <a class="dock-link dock-livepix" href="https://livepix.gg/jeffersonlivepix" target="_blank" rel="noopener noreferrer" aria-label="LivePix">
+   <img src="assets/logo-livepix.webp" alt="Logo LivePix"><span>LivePix</span>
+  </a>
+  <a class="dock-link dock-ml" href="https://mercadolivre.com/sec/17pcTTz" target="_blank" rel="noopener noreferrer" aria-label="Mercado Livre">
+   <img src="assets/logo-mercado-livre.webp" alt="Logo Mercado Livre"><span>Mercado Livre</span>
+  </a>
+ </nav>
+</section>
+
+<section class="channel-stats-wrap" aria-label="Estatísticas do canal">
+ <div class="channel-stats">
+  <div class="stat-item"><span class="stat-icon" aria-hidden="true">🎬</span><div class="stat-copy"><strong class="stat-value" data-count="120" data-kind="plus">0</strong><span class="stat-label">Vídeos publicados</span></div></div>
+  <div class="stat-item"><span class="stat-icon" aria-hidden="true">👁️</span><div class="stat-copy"><strong class="stat-value" data-count="29700" data-kind="mil">0</strong><span class="stat-label">Visualizações em 7 dias</span></div></div>
+  <div class="stat-item"><span class="stat-icon" aria-hidden="true">👥</span><div class="stat-copy"><strong class="stat-value" data-count="1820000" data-kind="mi">0</strong><span class="stat-label">Inscritos</span></div></div>
+  <div class="stat-item"><span class="stat-icon" aria-hidden="true">🌍</span><div class="stat-copy"><strong class="stat-value" data-count="2" data-kind="rank">0</strong><span class="stat-label">Posição mundial</span></div></div>
+ </div>
+ <p class="stats-note">Indicadores informados pelo proprietário do canal.</p>
+</section>
+
+<main class="content-area">
+ <div class="columns">
+  <section class="panel about" id="sobre">
+   <h2 class="panel-heading"><span class="heading-icon">♛</span>Sobre o Canal</h2>
+   <p>Fala, galera! Eu sou o JeffersonYTx! Aqui você encontra game, diversão e muito mais!</p>
+   <a class="action" href="https://www.youtube.com/channel/UCiiLysN31pmMoBn_yHX1oCA">Conheça Mais <span>❯</span></a>
+  </section>
+  <section class="panel featured" id="conteudo">
+   <div class="featured-top"><h2 class="featured-title"><span class="play-mark">▶</span>Vídeos Recentes</h2><div class="video-actions"><button class="refresh-videos" id="refreshVideos" type="button">↻ Atualizar</button><a class="all-videos" href="https://www.youtube.com/channel/UCiiLysN31pmMoBn_yHX1oCA/videos" target="_blank" rel="noopener noreferrer">Ver todos ↗</a></div></div>
+   <div class="videos" id="latestVideos" aria-live="polite"><div class="video-state">Carregando os vídeos mais recentes do canal…</div></div>
+  </section>
+  <aside class="right-stack">
+   <section class="panel right-card" id="apoie"><h3><span class="right-icon">♥</span>Apoie o Canal</h3><p>Quer ajudar o canal a crescer?</p><a class="action" href="https://livepix.gg/jeffersonlivepix" target="_blank" rel="noopener">★ Apoiar Agora</a></section>
+   <section class="panel right-card" id="comunidade"><h3><span class="right-icon">☁</span>Nossa Comunidade</h3><p>Participe do nosso Discord!</p><a class="action" href="https://discord.gg/YVfKPnjwWk" target="_blank" rel="noopener">☁ Entrar no Discord</a></section>
+  </aside>
+ </div>
+</main>
+
+<footer>
+ <div class="site-footer">
+  <div class="foot-brand"><span class="foot-crown">♛</span><span>JeffersonYTx</span></div>
+  <span class="foot-sep"></span>
+  <a class="foot-url" href="https://www.jeffersonytx.com.br"><span class="globe">◎</span>www.jeffersonytx.com.br</a>
+  <div class="foot-motto">Juntos Somos Mais Fortes!</div>
+  <div class="foot-icons" aria-label="Redes sociais">
+   <a class="yt" href="https://www.youtube.com/channel/UCiiLysN31pmMoBn_yHX1oCA" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7a3 3 0 0 0-2-2C19 4.5 12 4.5 12 4.5s-7 0-9 .5a3 3 0 0 0-2 2A31 31 0 0 0 .5 12 31 31 0 0 0 1 17a3 3 0 0 0 2 2c2 .5 9 .5 9 .5s7 0 9-.5a3 3 0 0 0 2-2 31 31 0 0 0 .5-5 31 31 0 0 0-.5-5ZM9.5 15.5v-7l6 3.5z"/></svg></a>
+   <a class="tt" href="https://www.tiktok.com/@jeffersonytx" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M19.6 7.2a6.7 6.7 0 0 1-4.1-1.4v9.1a6.3 6.3 0 1 1-5.4-6.2v3.2a3.1 3.1 0 1 0 2.2 3V0h3.2c.2 2.5 1.7 4.5 4.1 5.1z"/></svg></a>
+   <a class="ig" href="https://www.instagram.com/jeffersonytx/" aria-label="Instagram"><img src="assets/logo-instagram.webp" alt="Instagram"></a>
+   <a class="tw" href="https://www.twitch.tv/" aria-label="Twitch"><svg viewBox="0 0 24 24"><path d="M3 2h19v13l-5 5h-4l-3 3H7v-3H3zm2 2v14h4v3l3-3h5l3-3V4zm5 3h2v6h-2zm5 0h2v6h-2z"/></svg></a>
+   <a class="dc" href="https://discord.gg/YVfKPnjwWk" aria-label="Discord"><svg viewBox="0 0 24 24"><path d="M19.7 5.2A18 18 0 0 0 15.3 4l-.5 1a16 16 0 0 0-5.6 0l-.5-1a18 18 0 0 0-4.4 1.2C1.5 9.3.8 13.3 1.2 17.2a18 18 0 0 0 5.4 2.7l1.2-2a11 11 0 0 1-1.9-.9l.5-.4a13 13 0 0 0 11.2 0l.5.4a11 11 0 0 1-1.9.9l1.2 2a18 18 0 0 0 5.4-2.7c.5-4.5-.8-8.5-3.1-12ZM8.8 14.8c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Zm6.4 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2Z"/></svg></a>
+  </div>
+ </div>
+ <div class="copyright">© <span id="year"></span> JeffersonYTx. Todos os direitos reservados.</div>
+</footer>
+<div class="search-modal" id="searchModal" role="dialog" aria-modal="true"
+     aria-labelledby="searchTitle" aria-describedby="searchHelp" aria-hidden="true">
+ <div class="search-card">
+  <button class="close" id="closeSearch" type="button" aria-label="Fechar pesquisa">×</button>
+  <h2 id="searchTitle">Buscar no JeffersonYTx</h2>
+  <p id="searchHelp">Pesquise por seções, redes sociais ou títulos dos vídeos carregados.</p>
+  <label class="sr-only" for="searchInput">Termo de pesquisa</label>
+  <input id="searchInput" type="search" autocomplete="off" placeholder="Ex.: sobre, vídeos, Discord…">
+  <p id="searchStatus" class="search-status" role="status" aria-live="polite"></p>
+  <ul id="searchResults" class="search-results" aria-label="Resultados da pesquisa"></ul>
+ </div>
+</div>
+<script>
+(() => {
+  'use strict';
+
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+  const year = $('#year');
+  if (year) year.textContent = String(new Date().getFullYear());
+
+  // Pesquisa real nas secções, links e vídeos atualmente carregados.
+  const modal = $('#searchModal');
+  const searchInput = $('#searchInput');
+  const searchBtn = $('#searchBtn');
+  const closeSearchBtn = $('#closeSearch');
+  const searchStatus = $('#searchStatus');
+  const searchResults = $('#searchResults');
+  let previousFocus = null;
+
+  const searchableItems = () => {
+    const items = [
+      { title: 'Início', keywords: 'home página principal', target: 'inicio' },
+      { title: 'Vídeos Recentes', keywords: 'vídeo vídeos gameplay conteúdo playlist', target: 'conteudo' },
+      { title: 'Sobre o Canal', keywords: 'sobre JeffersonYTx canal games diversão', target: 'sobre' },
+      { title: 'Apoie o Canal', keywords: 'apoio apoiar livepix doação', target: 'apoie' },
+      { title: 'Nossa Comunidade', keywords: 'comunidade discord grupo', target: 'comunidade' }
+    ];
+    $$('.dock-link').forEach(link => items.push({
+      title: link.innerText.trim(),
+      keywords: link.getAttribute('aria-label') || '',
+      url: link.href
+    }));
+    $$('#latestVideos .video').forEach(link => {
+      const title = $('strong', link)?.textContent?.trim() || 'Vídeo';
+      items.push({ title, keywords: 'vídeo gameplay youtube', url: link.href });
+    });
+    return items;
+  };
+
+  function closeSearch() {
+    if (!modal) return;
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    if (previousFocus?.isConnected) previousFocus.focus();
+  }
+
+  function openSearch() {
+    if (!modal || !searchInput) return;
+    previousFocus = document.activeElement;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    searchInput.value = '';
+    if (searchStatus) searchStatus.textContent = 'Digite para pesquisar.';
+    if (searchResults) searchResults.replaceChildren();
+    searchInput.focus();
+  }
+
+  function runSearch() {
+    if (!searchInput || !searchResults || !searchStatus) return;
+    const query = searchInput.value.trim().toLocaleLowerCase('pt-BR');
+    searchResults.replaceChildren();
+    if (!query) {
+      searchStatus.textContent = 'Digite para pesquisar.';
+      return;
+    }
+    const matches = searchableItems().filter(item =>
+      `${item.title} ${item.keywords || ''}`.toLocaleLowerCase('pt-BR').includes(query)
+    ).slice(0, 12);
+
+    if (!matches.length) {
+      searchStatus.textContent = 'Nenhum resultado encontrado. Tente outro termo.';
+      return;
+    }
+    searchStatus.textContent = `${matches.length} resultado(s) encontrado(s).`;
+    matches.forEach(item => {
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      a.textContent = item.title;
+      if (item.target) {
+        a.href = `#${encodeURIComponent(item.target)}`;
+        a.addEventListener('click', event => {
+          event.preventDefault();
+          closeSearch();
+          document.getElementById(item.target)?.scrollIntoView({
+            behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+          });
+        });
+      } else {
+        a.href = item.url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.addEventListener('click', closeSearch);
+      }
+      li.append(a);
+      searchResults.append(li);
+    });
+  }
+
+  searchBtn?.addEventListener('click', openSearch);
+  closeSearchBtn?.addEventListener('click', closeSearch);
+  searchInput?.addEventListener('input', runSearch);
+  modal?.addEventListener('click', event => {
+    if (event.target === modal) closeSearch();
+  });
+  document.addEventListener('keydown', event => {
+    if (!modal?.classList.contains('open')) return;
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      closeSearch();
+      return;
+    }
+    if (event.key === 'Tab') {
+      const focusable = $$('button:not([disabled]),input:not([disabled]),a[href],[tabindex]:not([tabindex="-1"])', modal)
+        .filter(el => el.getClientRects().length);
+      if (!focusable.length) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault(); last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault(); first.focus();
+      }
+    }
+  });
+
+  // Contadores: mantêm os valores configurados no HTML e respeitam movimento reduzido.
+  function animateChannelStats() {
+    const counters = $$('.stat-value[data-count]');
+    if (!counters.length) return;
+    const format = (value, kind) => {
+      if (kind === 'plus') return Math.round(value).toLocaleString('pt-BR') + '+';
+      if (kind === 'mil') return (value / 1000).toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' mil';
+      if (kind === 'mi') return (value / 1000000).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' mi';
+      if (kind === 'rank') return '#' + Math.round(value).toLocaleString('pt-BR');
+      return Math.round(value).toLocaleString('pt-BR');
+    };
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) {
+      counters.forEach(el => {
+        const count = Number(el.dataset.count);
+        if (Number.isFinite(count)) el.textContent = format(count, el.dataset.kind);
+      });
+      return;
+    }
+    const duration = 1500;
+    const start = performance.now();
+    function frame(now) {
+      const progress = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      counters.forEach(el => {
+        const end = Number(el.dataset.count);
+        if (Number.isFinite(end)) el.textContent = format(end * eased, el.dataset.kind);
+      });
+      if (progress < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', animateChannelStats, { once: true });
+  } else {
+    animateChannelStats();
+  }
+
+  // Vídeos: validação estrita, timeout, cache HTTP normal e fallback RSS.
+  const target = $('#latestVideos');
+  const refreshButton = $('#refreshVideos');
+  const channelId = 'UCiiLysN31pmMoBn_yHX1oCA';
+  let loadingPromise = null;
+  let refreshTimer = null;
+
+  function showState(message, error = false) {
+    if (!target) return;
+    target.replaceChildren();
+    const el = document.createElement('div');
+    el.className = 'video-state' + (error ? ' error' : '');
+    el.setAttribute('role', error ? 'alert' : 'status');
+    el.textContent = message;
+    target.append(el);
+  }
+
+  function validVideoId(value) {
+    return typeof value === 'string' && /^[A-Za-z0-9_-]{11}$/.test(value);
+  }
+
+  function normalizeVideo(item) {
+    if (!item || typeof item !== 'object') return null;
+    let videoId = typeof item.videoId === 'string' ? item.videoId : '';
+    if (!validVideoId(videoId) && typeof item.link === 'string') {
+      try {
+        const url = new URL(item.link);
+        if (url.hostname === 'youtu.be' || url.hostname.endsWith('.youtu.be')) {
+          videoId = url.pathname.split('/').filter(Boolean)[0] || '';
+        } else if (url.hostname === 'youtube.com' || url.hostname.endsWith('.youtube.com')) {
+          videoId = url.searchParams.get('v') || '';
+        }
+      } catch (_) { return null; }
+    }
+    if (!validVideoId(videoId)) return null;
+
+    const title = typeof item.title === 'string' ? item.title.trim().slice(0, 300) : '';
+    const publishedAt = typeof item.publishedAt === 'string' ? item.publishedAt : '';
+    const dateValid = publishedAt && Number.isFinite(Date.parse(publishedAt));
+    return {
+      videoId,
+      title: title || 'Vídeo do JeffersonYTx',
+      publishedAt: dateValid ? publishedAt : '',
+      thumbnail: `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`
+    };
+  }
+
+  function renderVideos(rawVideos) {
+    if (!target) return;
+    const videos = rawVideos.map(normalizeVideo).filter(Boolean).slice(0, 3);
+    target.replaceChildren();
+    if (!videos.length) {
+      showState('Ainda não há vídeos públicos disponíveis.');
+      return;
+    }
+    videos.forEach(video => {
+      const a = document.createElement('a');
+      a.className = 'video';
+      a.href = `https://www.youtube.com/watch?v=${encodeURIComponent(video.videoId)}`;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      const img = document.createElement('img');
+      img.src = video.thumbnail;
+      img.alt = `Miniatura: ${video.title}`;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.referrerPolicy = 'strict-origin-when-cross-origin';
+      img.addEventListener('error', () => {
+        img.src = `https://i.ytimg.com/vi/${video.videoId}/mqdefault.jpg`;
+      }, { once: true });
+      const info = document.createElement('div');
+      info.className = 'video-info';
+      const title = document.createElement('strong');
+      title.textContent = video.title;
+      const date = document.createElement('small');
+      date.textContent = video.publishedAt
+        ? `Publicado em ${new Date(video.publishedAt).toLocaleDateString('pt-BR')}` : '';
+      info.append(title, date);
+      a.append(img, info);
+      target.append(a);
+    });
+  }
+
+  async function fetchWithTimeout(url, timeoutMs = 9000) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      return await fetch(url, {
+        signal: controller.signal,
+        headers: { Accept: 'application/json, application/xml, text/xml;q=0.9, */*;q=0.8' }
+      });
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  async function getLocalVideos(force) {
+    const url = '/api/latest-videos' + (force ? '?refresh=1' : '');
+    const response = await fetchWithTimeout(url);
+    if (!response.ok) throw new Error(`API local respondeu HTTP ${response.status}`);
+    const data = await response.json();
+    if (!data || !Array.isArray(data.videos)) throw new Error('Formato inválido na resposta da API local.');
+    return data.videos;
+  }
+
+  async function getRssVideos() {
+    const feed = `https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(channelId)}`;
+    const endpoint = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(feed)}`;
+    const response = await fetchWithTimeout(endpoint);
+    if (!response.ok) throw new Error(`Serviço RSS respondeu HTTP ${response.status}`);
+    const data = await response.json();
+    if (data?.status !== 'ok' || !Array.isArray(data.items)) {
+      throw new Error('Resposta RSS inválida.');
+    }
+    return data.items.slice(0, 10).map(item => {
+      const link = typeof item.link === 'string' ? item.link : '';
+      const guid = typeof item.guid === 'string' ? item.guid : '';
+      let videoId = '';
+      try {
+        const url = new URL(link || guid);
+        if (url.hostname === 'youtu.be' || url.hostname.endsWith('.youtu.be')) {
+          videoId = url.pathname.split('/').filter(Boolean)[0] || '';
+        } else if (url.hostname === 'youtube.com' || url.hostname.endsWith('.youtube.com')) {
+          videoId = url.searchParams.get('v') || '';
+        }
+      } catch (_) { /* item inválido é descartado pelo normalizador */ }
+      return {
+        videoId,
+        title: typeof item.title === 'string' ? item.title : '',
+        publishedAt: typeof item.pubDate === 'string' ? item.pubDate : ''
+      };
+    });
+  }
+
+  async function loadVideos(force = false) {
+    if (!target) return;
+    if (loadingPromise) return loadingPromise;
+    if (refreshButton) {
+      refreshButton.disabled = true;
+      refreshButton.textContent = '↻ Atualizando…';
+    }
+    loadingPromise = (async () => {
+      try {
+        let videos;
+        try {
+          videos = await getLocalVideos(force);
+        } catch (localError) {
+          videos = await getRssVideos();
+        }
+        renderVideos(videos);
+      } catch (error) {
+        showState('Não foi possível carregar os vídeos agora. Verifique a conexão e tente novamente.', true);
+      } finally {
+        if (refreshButton) {
+          refreshButton.disabled = false;
+          refreshButton.textContent = '↻ Atualizar';
+        }
+        loadingPromise = null;
+      }
+    })();
+    return loadingPromise;
+  }
+
+  refreshButton?.addEventListener('click', () => loadVideos(true));
+  loadVideos();
+  // Atualização periódica sem sobrepor consultas em andamento.
+  refreshTimer = window.setInterval(() => {
+    if (document.visibilityState === 'visible') loadVideos(false);
+  }, 5 * 60 * 1000);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && !loadingPromise) {
+      // Evita requisição imediata a cada troca de aba; o intervalo faz a atualização.
+    }
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const video = document.getElementById('site-background-video');
+  const image = document.getElementById('site-background-image');
+  if (!video || !image) return;
+
+  const imageCandidates = [
+    'assets/fundo-neon.webp',
+    'assets/fundo-neon.jpg',
+    'assets/fundo-neon.png'
+  ];
+  let imageIndex = 0;
+
+  function useNextImage() {
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
+    video.style.display = 'none';
+
+    if (imageIndex >= imageCandidates.length) {
+      image.removeAttribute('src');
+      image.style.display = 'none';
+      return; // A cor #08040d do contêiner permanece como reserva.
+    }
+
+    image.style.display = 'none';
+    image.onload = () => {
+      image.style.display = 'block';
+    };
+    image.onerror = () => {
+      imageIndex += 1;
+      useNextImage();
+    };
+    image.src = imageCandidates[imageIndex] + '?v=' + Date.now();
+  }
+
+  video.muted = true;
+  video.defaultMuted = true;
+  video.loop = true;
+  video.autoplay = true;
+  video.playsInline = true;
+
+  video.addEventListener('canplay', () => {
+    video.style.display = 'block';
+    image.style.display = 'none';
+    const playback = video.play();
+    if (playback && typeof playback.catch === 'function') {
+      playback.catch(() => useNextImage());
+    }
+  }, { once: true });
+
+  video.addEventListener('error', useNextImage, { once: true });
+  video.src = 'assets/fundo-neon.mp4?v=' + Date.now();
+  video.load();
+})();
+</script>
+
+</body></html>
