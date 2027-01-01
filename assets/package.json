@@ -1,0 +1,12 @@
+{
+  "name": "jeffersonytx-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site JeffersonYTx com os três uploads mais recentes via RSS público do YouTube",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
